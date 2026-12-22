@@ -267,7 +267,7 @@
     "tierTitlePlural": "Sponsors",
     "tierLevel": 2,
     "rel": "sponsored",
-    "link": "https://github.com/Ryanjso?ref=middleapi&utm_source=middleapi&utm_medium=sponsor"
+    "link": "https://ryan.so/?ref=middleapi&utm_source=middleapi&utm_medium=sponsor"
   },
   {
     "provider": "github",
@@ -889,7 +889,7 @@
     "provider": "github",
     "login": "nelsonlaidev",
     "name": "Nelson Lai",
-    "avatar": "https://avatars.githubusercontent.com/u/75498339?u=2fc0e0b95dd184c5ffb744df977cb15a18b60672&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/75498339?u=79b6ce692d3ffb0ef19fa318e9117e1476571d96&v=4",
     "amount": -1,
     "type": "User",
     "createdAt": "2025-10-12T11:26:42Z",
