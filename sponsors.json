@@ -1,6 +1,20 @@
 [
   {
     "provider": "github",
+    "login": "Neon-Open-Source-Treasury",
+    "name": "Databricks Neon",
+    "avatar": "https://avatars.githubusercontent.com/u/240764688?v=4",
+    "amount": 1000,
+    "type": "Organization",
+    "createdAt": "2026-12-22T19:05:24Z",
+    "tierTitle": "Special Sponsor",
+    "tierTitlePlural": "Special Sponsors",
+    "tierLevel": 5,
+    "rel": "sponsored",
+    "link": "https://neon.com/programs/open-source?ref=middleapi&utm_source=middleapi&utm_medium=sponsor"
+  },
+  {
+    "provider": "github",
     "login": "screenshotone",
     "name": "ScreenshotOne.com",
     "avatar": "https://avatars.githubusercontent.com/u/97035603?v=4",
@@ -170,20 +184,6 @@
     "tierLevel": 2,
     "rel": "sponsored",
     "link": "https://github.com/herrfugbaum?ref=middleapi&utm_source=middleapi&utm_medium=sponsor"
-  },
-  {
-    "provider": "github",
-    "login": "ryota-murakami",
-    "name": "Ryota Murakami",
-    "avatar": "https://avatars.githubusercontent.com/u/5501268?u=599389e03340734325726ca3f8f423c021d47d7f&v=4",
-    "amount": 10,
-    "type": "User",
-    "createdAt": "2025-05-13T10:18:05Z",
-    "tierTitle": "Sponsor",
-    "tierTitlePlural": "Sponsors",
-    "tierLevel": 2,
-    "rel": "sponsored",
-    "link": "https://laststance.io/?ref=middleapi&utm_source=middleapi&utm_medium=sponsor"
   },
   {
     "provider": "github",
@@ -747,6 +747,20 @@
   },
   {
     "provider": "github",
+    "login": "ryota-murakami",
+    "name": "Ryota Murakami",
+    "avatar": "https://avatars.githubusercontent.com/u/5501268?u=599389e03340734325726ca3f8f423c021d47d7f&v=4",
+    "amount": -1,
+    "type": "User",
+    "createdAt": "2025-05-13T10:18:05Z",
+    "tierTitle": "Past Sponsor",
+    "tierTitlePlural": "Past Sponsors",
+    "tierLevel": 0,
+    "rel": "sponsored",
+    "link": "https://laststance.io/?ref=middleapi&utm_source=middleapi&utm_medium=sponsor"
+  },
+  {
+    "provider": "github",
     "login": "ryuzdev",
     "name": "ryuz",
     "avatar": "https://avatars.githubusercontent.com/u/196539378?u=d38374588d219b6748b16406982f6559411466d4&v=4",
@@ -889,7 +903,7 @@
     "provider": "github",
     "login": "nelsonlaidev",
     "name": "Nelson Lai",
-    "avatar": "https://avatars.githubusercontent.com/u/75498339?u=79b6ce692d3ffb0ef19fa318e9117e1476571d96&v=4",
+    "avatar": "https://avatars.githubusercontent.com/u/75498339?u=34518b61265e856458df924780dff1e8e00fc134&v=4",
     "amount": -1,
     "type": "User",
     "createdAt": "2025-10-12T11:26:42Z",
